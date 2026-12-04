@@ -11,13 +11,13 @@ const A = {
 };
 
 const milestones = [
-  { year: "2023 June", title: "Started the Journey", desc: "Dove deep into full-stack development, mastering React, Node.js, and building my first production apps.", color: A.gold },
-  { year: "2023 December", title: "Postgraduate CS Journey", desc: "Began pursuing an M.S. in Computer Science focused on Data Structures, Algorithms, and advanced software engineering principles.", color: A.rose },
-  { year: "2024 November", title: "Frontend Engineering", desc: "Started building modern, scalable web applications with React, TypeScript, TanStack Query, Redux and performance-focused UI architecture.", color: A.cyan },
-  { year: "2025 April", title: "Backend Engineering", desc: "Built scalable backend services, REST APIs, and real-time systems using Node.js, MongoDB, Redis, and event-driven architectures.", color: A.rose },
-  { year: "2025 September", title: "Full Stack Engineering", desc: "Built end-to-end AI-powered platforms combining scalable backend systems, modern frontend experiences, and real-time face recognition workflows.", color: A.violet },
-  { year: "2025-26", title: "AI-First Products", desc: "Launched AI-powered SaaS products — face recognition systems, predictive analytics, and intelligent automation.", color: A.violet },
-  { year: "2025", title: "The Future", desc: "Pushing boundaries in Generative AI, real-time systems, and creating the next generation of intelligent applications.", color: A.gold },
+  { year: "2024 March", title: "Graduate CS Journey", desc: "Began pursuing an BCA in Computer Science focused on basic programming.", color: A.rose },
+  { year: "2024 December", title: "Started the Journey", desc: "Dove deep into full-stack development, mastering React, Node.js, and building my first production apps.", color: A.gold },
+  { year: "2025 June", title: "Frontend Engineering", desc: "Started building modern, scalable web applications with React and TypeScript.", color: A.cyan },
+  { year: "2025 August", title: "Backend Engineering", desc: "Built scalable backend services, REST APIs, and real-time systems using Node.js, MongoDB and SQL.", color: A.rose },
+  { year: "2025 September", title: "Full Stack Engineering", desc: "Built end-to-end AI-powered platforms combining scalable backend systems, modern frontend experiences, and real-time communication.", color: A.violet },
+  { year: "2025-26", title: "Android Development", desc: "Build modern android application with AI intigrated Real-Time communication.", color: A.violet },
+  { year: "2026", title: "The Future", desc: "Pushing boundaries in Generative AI, real-time systems, and creating the next generation of intelligent applications.", color: A.gold },
 ];
 
 export default function Timeline() {

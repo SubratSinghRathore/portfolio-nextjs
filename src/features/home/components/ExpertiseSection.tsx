@@ -570,6 +570,7 @@ export default function ExpertiseSection() {
 ];
     return (
         <section
+            id="services"
             ref={ref}
             className="relative py-32 md:py-40 overflow-hidden"
             style={{ backgroundColor: "#070708" }}

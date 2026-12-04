@@ -28,7 +28,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Saurabh Kushwaha - Full Stack Engineer",
+  title: "Subrat Singh - Full Stack Engineer",
   description: myInfo.description,
 };
 
@@ -40,11 +40,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       className={`${geistSans.variable} ${geistMono.variable} ${playfair.variable} ${inter.variable} h-full antialiased`}
     >
       <head>
-        {/* <script
+        <Script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var key='portfolio-theme';var saved=localStorage.getItem(key);var systemDark=window.matchMedia('(prefers-color-scheme: dark)').matches;var isDark=saved?saved==='dark':systemDark;document.documentElement.classList.toggle('dark',isDark);document.documentElement.style.colorScheme=isDark?'dark':'light';}catch(e){}})();`,
           }}
-        /> */}
+        />
         <Script
           id="theme-init"
           strategy="beforeInteractive"

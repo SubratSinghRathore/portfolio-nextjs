@@ -3,7 +3,7 @@
 import { FormEvent, useEffect, useState } from "react";
 import { X, ArrowUpRight, Clock3, MessageSquareText, PhoneCall } from "lucide-react";
 
-const WHATSAPP_NUMBER = "9889840089";
+const WHATSAPP_NUMBER = "7905046490";
 
 type BookingFormState = {
   name: string;

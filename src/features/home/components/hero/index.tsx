@@ -5,11 +5,11 @@ import StaggerContainer from "./stagger-container.client";
 
 export default function Hero() {
   return (
-    <section className="relative w-full min-h-[75vh] lg:min-h-screen flex flex-col items-center justify-center md:pt-24 pb-12 px-4 overflow-hidden">
+    <section id="home" className="relative w-full min-h-[75vh] lg:min-h-screen flex flex-col items-center justify-center md:pt-24 pb-12 px-4 overflow-hidden">
       <StaggerContainer>
         <div className="mb-12">
           <a
-            href="https://wa.me/9889840089"
+            href="https://wa.me/7905046490"
             target="_blank"
             rel="noopener noreferrer"
             className="group relative flex items-center gap-2 px-5 py-2.5 bg-background rounded-full shadow-[0_2px_15px_rgba(0,0,0,0.06)] border border-foreground/5 hover:shadow-[0_4px_20px_rgba(0,0,0,0.1)] transition-all duration-300"
@@ -49,7 +49,7 @@ export default function Hero() {
 
         <div className="w-full text-center mb-8">
           <h1 className="text-[12vw] md:text-[180px] lg:text-[220px] leading-[0.8] font-black tracking-tighter text-foreground uppercase selection:bg-foreground selection:text-background">
-            SAURABH
+            SUBRAT
           </h1>
         </div>
 

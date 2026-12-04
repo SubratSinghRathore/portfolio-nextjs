@@ -14,7 +14,7 @@ export default function Footer() {
             SK
           </div>
           <span className="text-sm font-medium text-foreground/50">
-            &copy; 2026 Saurabh. All rights reserved.
+            &copy; 2026 Subrat Singh. All rights reserved.
           </span>
         </div>
 

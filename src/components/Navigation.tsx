@@ -69,12 +69,12 @@ export default function Navigation() {
           transition={{ duration: 0.3, ease: easeOutExpo }}
         >
           <div className="font-serif italic font-bold text-3xl tracking-tighter">
-            SK
+            SS
           </div>
           <div className="h-6 w-px bg-foreground/10 hidden md:block"></div>
           <div className="hidden md:flex flex-col text-[10px] font-bold tracking-wider uppercase">
             <span className="text-foreground/50 font-medium">Creative Engineer</span>
-            <span className="font-medium" style={{ color: "#E8553A" }}>Building The Future</span>
+            <span className="font-medium" style={{ color: "rgb(232, 184, 75)" }}>Building The Future</span>
           </div>
         </motion.div>
 
@@ -84,7 +84,7 @@ export default function Navigation() {
             {headerMenu.map((item, i) => (
               <motion.a
                 key={item}
-                href={`/${item.toLowerCase()}`}
+                href={`/#${item.toLowerCase()}`}
                 className={clsx(
                   "px-4 py-2 text-sm font-light rounded-full transition-colors",
                   i === 0

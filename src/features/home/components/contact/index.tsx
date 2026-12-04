@@ -49,7 +49,7 @@ export default function Contact() {
             </p>
 
             <a
-              href="mailto:hello@saurabh.dev"
+              href="mailto:dev.subrat777@gmail.com"
               className="group inline-flex items-center gap-3 rounded-full px-8 py-4 text-lg font-semibold text-black transition-all duration-300 hover:scale-105"
               style={{
                 backgroundColor: "#E8B84B",

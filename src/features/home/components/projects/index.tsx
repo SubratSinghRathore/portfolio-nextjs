@@ -16,7 +16,7 @@ export default function ProjectShowcase() {
 
   return (
     <section
-      className="relative py-32 md:py-40 overflow-hidden"
+      className="relative py-32 md:py-40 overflow-hidden" id="work"
       style={{ backgroundColor: "#070708" }}
     >
       <div className="absolute inset-0 pointer-events-none">
