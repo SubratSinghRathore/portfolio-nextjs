@@ -22,7 +22,7 @@ export default function Footer() {
           {["Home", "About", "Work", "Contact"].map((item) => (
             <a
               key={item}
-              href={`/#${item.toLowerCase()}`}
+              href={`#${item.toLowerCase()}`}
               className="text-sm text-foreground/40 transition-colors duration-300 hover:text-[#E8B84B]"
             >
               {item}
