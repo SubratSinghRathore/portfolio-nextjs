@@ -74,7 +74,7 @@ export default function MobileNav({
             <div className="flex-1 overflow-y-auto py-4 px-3">
               <nav className="flex flex-col gap-1">
                 {headerMenu.map((item, i) => {
-                  const href = `/${item.toLowerCase()}`;
+                  const href = `#${item.toLowerCase()}`;
                   const isActive = pathname === href || (href === "/home" && pathname === "/");
 
                   return (
