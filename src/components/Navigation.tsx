@@ -84,7 +84,7 @@ export default function Navigation() {
             {headerMenu.map((item, i) => (
               <motion.a
                 key={item}
-                href={`/#${item.toLowerCase()}`}
+                href={`#${item.toLowerCase()}`}
                 className={clsx(
                   "px-4 py-2 text-sm font-light rounded-full transition-colors",
                   i === 0
